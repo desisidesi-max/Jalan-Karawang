@@ -1,0 +1,6 @@
+{
+  "name": "SiJalan Karawang — Monitoring Jalan & Proyek 2026",
+  "description": "Portal Monitoring Kondisi Jalan Rusak Laporan Warga Berbasis Geotagging dan Transparansi Proyek Infrastruktur Jalan Kabupaten Karawang Tahun 2026.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
